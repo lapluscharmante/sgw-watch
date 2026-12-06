@@ -1,61 +1,5 @@
 [
   {
-    "itemId": "285995722",
-    "listingUrl": "https://shopgoodwill.com/item/285995722",
-    "title": "Huion Inspiroy Q11K Wireless Graphics Pen Tablet Black with Box",
-    "status": "ACTIVE",
-    "auctionState": "active",
-    "currentPrice": 19.99,
-    "minimumBid": 19.99,
-    "startingPrice": 19.99,
-    "buyNowPrice": 29.99,
-    "numBids": 0,
-    "shippingPrice": 0,
-    "oneCentShipping": false,
-    "sellerId": 8,
-    "endTime": "2026-12-05T18:24:00",
-    "startTime": "2026-11-30T23:22:19.357",
-    "remainingTime": "7h 13m",
-    "categoryId": 178,
-    "categoryName": "Peripherals",
-    "imageURL": "https://shopgoodwillimages.azureedge.net/production/8\\Item\\2026-12-01\\61cc9f1e-1937-4fcb-8ee1-ce83c1cf4a92on42_1201t1.jpeg",
-    "images": [
-      "https://shopgoodwillimages.azureedge.net/production/8\\Item\\2026-12-01\\61cc9f1e-1937-4fcb-8ee1-ce83c1cf4a92on42_1201t1.jpeg"
-    ],
-    "sourceId": "search:searchText=1k",
-    "sourceType": "search",
-    "sourceLabel": "1k",
-    "scrapedAt": "2026-12-05T19:10:49.664Z"
-  },
-  {
-    "itemId": "286108822",
-    "listingUrl": "https://shopgoodwill.com/item/286108822",
-    "title": "Huion Inspiroy Q11K Wireless Graphics Tablet Only UNTESTED",
-    "status": "ACTIVE",
-    "auctionState": "active",
-    "currentPrice": 9.99,
-    "minimumBid": 9.99,
-    "startingPrice": 9.99,
-    "buyNowPrice": 19.99,
-    "numBids": 0,
-    "shippingPrice": 0,
-    "oneCentShipping": false,
-    "sellerId": 376,
-    "endTime": "2026-12-05T20:00:00",
-    "startTime": "2026-12-01T20:23:22",
-    "remainingTime": "8h 49m",
-    "categoryId": 365,
-    "categoryName": "Tablets",
-    "imageURL": "https://shopgoodwillimages.azureedge.net/production/376\\Items\\2026-11-20\\ad62dc65-f954-43dd-b8d5-94b2fe442cd4gewc_1120t1.jpeg",
-    "images": [
-      "https://shopgoodwillimages.azureedge.net/production/376\\Items\\2026-11-20\\ad62dc65-f954-43dd-b8d5-94b2fe442cd4gewc_1120t1.jpeg"
-    ],
-    "sourceId": "search:searchText=1k",
-    "sourceType": "search",
-    "sourceLabel": "1k",
-    "scrapedAt": "2026-12-05T19:10:49.665Z"
-  },
-  {
     "itemId": "286276031",
     "listingUrl": "https://shopgoodwill.com/item/286276031",
     "title": "9.41K YELLOW GOLD RING W RUBY",
@@ -71,7 +15,7 @@
     "sellerId": 17,
     "endTime": "2026-12-06T22:23:00",
     "startTime": "2026-12-03T07:47:54",
-    "remainingTime": "1d 11h",
+    "remainingTime": "11h 13m",
     "categoryId": 88,
     "categoryName": "Rings",
     "imageURL": "https://shopgoodwillimages.azureedge.net/production/17\\Items\\2026-12-04\\d2548a27-aaf0-4b43-8b3f-5247ef8dad15mmb_1204t1.jpeg",
@@ -81,7 +25,7 @@
     "sourceId": "search:searchText=1k",
     "sourceType": "search",
     "sourceLabel": "1k",
-    "scrapedAt": "2026-12-05T19:10:49.665Z"
+    "scrapedAt": "2026-12-06T19:09:12.716Z"
   },
   {
     "itemId": "285973344",
@@ -99,7 +43,7 @@
     "sellerId": 130,
     "endTime": "2026-12-07T18:13:00",
     "startTime": "2026-11-30T20:01:19.06",
-    "remainingTime": "2d 7h",
+    "remainingTime": "1d 7h",
     "categoryId": 1706,
     "categoryName": "Size 9.5",
     "imageURL": "https://shopgoodwillimages.azureedge.net/production/130\\Item\\2026-11-30\\3570cf75-2949-412a-8771-ea6ba753d469wood_1130t1.jpeg",
@@ -109,7 +53,7 @@
     "sourceId": "search:searchText=1k",
     "sourceType": "search",
     "sourceLabel": "1k",
-    "scrapedAt": "2026-12-05T19:10:49.665Z"
+    "scrapedAt": "2026-12-06T19:09:12.717Z"
   },
   {
     "itemId": "286253134",
@@ -127,7 +71,7 @@
     "sellerId": 8,
     "endTime": "2026-12-07T18:28:00",
     "startTime": "2026-12-02T22:29:11.117",
-    "remainingTime": "2d 7h",
+    "remainingTime": "1d 7h",
     "categoryId": 196,
     "categoryName": "Appliances",
     "imageURL": "https://shopgoodwillimages.azureedge.net/production/8\\Item\\2026-12-03\\5c3793b9-7fae-49cd-acc8-823d27d49510osas_1203t1.jpeg",
@@ -137,6 +81,62 @@
     "sourceId": "search:searchText=1k",
     "sourceType": "search",
     "sourceLabel": "1k",
-    "scrapedAt": "2026-12-05T19:10:49.665Z"
+    "scrapedAt": "2026-12-06T19:09:12.717Z"
+  },
+  {
+    "itemId": "286253148",
+    "listingUrl": "https://shopgoodwill.com/item/286253148",
+    "title": "Lyft 1K Driver Black Softshell Jacket XL Fleece Lined Full Zipper Pocket",
+    "status": "ACTIVE",
+    "auctionState": "active",
+    "currentPrice": 24.99,
+    "minimumBid": 24.99,
+    "startingPrice": 24.99,
+    "buyNowPrice": 39.99,
+    "numBids": 0,
+    "shippingPrice": 5.99,
+    "oneCentShipping": false,
+    "sellerId": 8,
+    "endTime": "2026-12-07T18:36:00",
+    "startTime": "2026-12-02T22:29:22.927",
+    "remainingTime": "1d 7h",
+    "categoryId": 1997,
+    "categoryName": "Size XL",
+    "imageURL": "https://shopgoodwillimages.azureedge.net/production/8\\Item\\2026-12-03\\2255e202-ac73-44fb-8061-db44bab3a7b6evel_1203t1.jpeg",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/8\\Item\\2026-12-03\\2255e202-ac73-44fb-8061-db44bab3a7b6evel_1203t1.jpeg"
+    ],
+    "sourceId": "search:searchText=1k",
+    "sourceType": "search",
+    "sourceLabel": "1k",
+    "scrapedAt": "2026-12-06T19:09:12.717Z"
+  },
+  {
+    "itemId": "286255044",
+    "listingUrl": "https://shopgoodwill.com/item/286255044",
+    "title": "Labcharge Ionic1611k Ionic Air Purifier USB Car Air Cleaner 2-Pack",
+    "status": "ACTIVE",
+    "auctionState": "active",
+    "currentPrice": 19.99,
+    "minimumBid": 19.99,
+    "startingPrice": 19.99,
+    "buyNowPrice": 29.99,
+    "numBids": 0,
+    "shippingPrice": 0,
+    "oneCentShipping": false,
+    "sellerId": 8,
+    "endTime": "2026-12-07T18:49:00",
+    "startTime": "2026-12-02T23:10:55.06",
+    "remainingTime": "1d 7h",
+    "categoryId": 196,
+    "categoryName": "Appliances",
+    "imageURL": "https://shopgoodwillimages.azureedge.net/production/8\\Item\\2026-12-03\\bac2f782-78f7-47e1-b5f9-658fde35d4bfosas_1203t1.jpeg",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/8\\Item\\2026-12-03\\bac2f782-78f7-47e1-b5f9-658fde35d4bfosas_1203t1.jpeg"
+    ],
+    "sourceId": "search:searchText=1k",
+    "sourceType": "search",
+    "sourceLabel": "1k",
+    "scrapedAt": "2026-12-06T19:09:12.717Z"
   }
 ]
