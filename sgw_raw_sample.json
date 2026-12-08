@@ -1,33 +1,5 @@
 [
   {
-    "itemId": "286276031",
-    "listingUrl": "https://shopgoodwill.com/item/286276031",
-    "title": "9.41K YELLOW GOLD RING W RUBY",
-    "status": "ACTIVE",
-    "auctionState": "active",
-    "currentPrice": 174.99,
-    "minimumBid": 174.99,
-    "startingPrice": 174.99,
-    "buyNowPrice": 299.99,
-    "numBids": 1,
-    "shippingPrice": 0,
-    "oneCentShipping": false,
-    "sellerId": 17,
-    "endTime": "2026-12-06T22:23:00",
-    "startTime": "2026-12-03T07:47:54",
-    "remainingTime": "11h 13m",
-    "categoryId": 88,
-    "categoryName": "Rings",
-    "imageURL": "https://shopgoodwillimages.azureedge.net/production/17\\Items\\2026-12-04\\d2548a27-aaf0-4b43-8b3f-5247ef8dad15mmb_1204t1.jpeg",
-    "images": [
-      "https://shopgoodwillimages.azureedge.net/production/17\\Items\\2026-12-04\\d2548a27-aaf0-4b43-8b3f-5247ef8dad15mmb_1204t1.jpeg"
-    ],
-    "sourceId": "search:searchText=1k",
-    "sourceType": "search",
-    "sourceLabel": "1k",
-    "scrapedAt": "2026-12-06T19:09:12.716Z"
-  },
-  {
     "itemId": "285973344",
     "listingUrl": "https://shopgoodwill.com/item/285973344",
     "title": "Cole Haan Womens Black Patent Leather High Heel Pumps Size 9.5B IT-001KEX",
@@ -43,7 +15,7 @@
     "sellerId": 130,
     "endTime": "2026-12-07T18:13:00",
     "startTime": "2026-11-30T20:01:19.06",
-    "remainingTime": "1d 7h",
+    "remainingTime": "1h 46m",
     "categoryId": 1706,
     "categoryName": "Size 9.5",
     "imageURL": "https://shopgoodwillimages.azureedge.net/production/130\\Item\\2026-11-30\\3570cf75-2949-412a-8771-ea6ba753d469wood_1130t1.jpeg",
@@ -53,7 +25,7 @@
     "sourceId": "search:searchText=1k",
     "sourceType": "search",
     "sourceLabel": "1k",
-    "scrapedAt": "2026-12-06T19:09:12.717Z"
+    "scrapedAt": "2026-12-08T00:26:17.568Z"
   },
   {
     "itemId": "286253134",
@@ -71,7 +43,7 @@
     "sellerId": 8,
     "endTime": "2026-12-07T18:28:00",
     "startTime": "2026-12-02T22:29:11.117",
-    "remainingTime": "1d 7h",
+    "remainingTime": "2h 1m",
     "categoryId": 196,
     "categoryName": "Appliances",
     "imageURL": "https://shopgoodwillimages.azureedge.net/production/8\\Item\\2026-12-03\\5c3793b9-7fae-49cd-acc8-823d27d49510osas_1203t1.jpeg",
@@ -81,7 +53,7 @@
     "sourceId": "search:searchText=1k",
     "sourceType": "search",
     "sourceLabel": "1k",
-    "scrapedAt": "2026-12-06T19:09:12.717Z"
+    "scrapedAt": "2026-12-08T00:26:17.568Z"
   },
   {
     "itemId": "286253148",
@@ -99,7 +71,7 @@
     "sellerId": 8,
     "endTime": "2026-12-07T18:36:00",
     "startTime": "2026-12-02T22:29:22.927",
-    "remainingTime": "1d 7h",
+    "remainingTime": "2h 9m",
     "categoryId": 1997,
     "categoryName": "Size XL",
     "imageURL": "https://shopgoodwillimages.azureedge.net/production/8\\Item\\2026-12-03\\2255e202-ac73-44fb-8061-db44bab3a7b6evel_1203t1.jpeg",
@@ -109,7 +81,7 @@
     "sourceId": "search:searchText=1k",
     "sourceType": "search",
     "sourceLabel": "1k",
-    "scrapedAt": "2026-12-06T19:09:12.717Z"
+    "scrapedAt": "2026-12-08T00:26:17.569Z"
   },
   {
     "itemId": "286255044",
@@ -127,7 +99,7 @@
     "sellerId": 8,
     "endTime": "2026-12-07T18:49:00",
     "startTime": "2026-12-02T23:10:55.06",
-    "remainingTime": "1d 7h",
+    "remainingTime": "2h 22m",
     "categoryId": 196,
     "categoryName": "Appliances",
     "imageURL": "https://shopgoodwillimages.azureedge.net/production/8\\Item\\2026-12-03\\bac2f782-78f7-47e1-b5f9-658fde35d4bfosas_1203t1.jpeg",
@@ -137,6 +109,34 @@
     "sourceId": "search:searchText=1k",
     "sourceType": "search",
     "sourceLabel": "1k",
-    "scrapedAt": "2026-12-06T19:09:12.717Z"
+    "scrapedAt": "2026-12-08T00:26:17.569Z"
+  },
+  {
+    "itemId": "285946025",
+    "listingUrl": "https://shopgoodwill.com/item/285946025",
+    "title": "Timberland Lakeville Chelsea Boots Women's Size 9 Black Leather TB0A1KFY W/ Box",
+    "status": "ACTIVE",
+    "auctionState": "active",
+    "currentPrice": 10.99,
+    "minimumBid": 10.99,
+    "startingPrice": 10.99,
+    "buyNowPrice": 12.99,
+    "numBids": 0,
+    "shippingPrice": 0,
+    "oneCentShipping": false,
+    "sellerId": 196,
+    "endTime": "2026-12-07T20:04:00",
+    "startTime": "2026-11-30T18:35:34",
+    "remainingTime": "3h 37m",
+    "categoryId": 162,
+    "categoryName": "Shoes Women's",
+    "imageURL": "https://shopgoodwillimages.azureedge.net/production/196\\Items\\2026-11-23\\7a8953dc-0db4-4386-9818-efc50b33174asher_1123t1.jpeg",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/196\\Items\\2026-11-23\\7a8953dc-0db4-4386-9818-efc50b33174asher_1123t1.jpeg"
+    ],
+    "sourceId": "search:searchText=1k",
+    "sourceType": "search",
+    "sourceLabel": "1k",
+    "scrapedAt": "2026-12-08T00:26:17.569Z"
   }
 ]
