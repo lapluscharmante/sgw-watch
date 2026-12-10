@@ -1,33 +1,5 @@
 [
   {
-    "itemId": "286107419",
-    "listingUrl": "https://shopgoodwill.com/item/286107419",
-    "title": "1.42g 11k Gold Hoop Earring Twisted Textured Stud Leaf Grape Motif",
-    "status": "ACTIVE",
-    "auctionState": "active",
-    "currentPrice": 49.97,
-    "minimumBid": 49.97,
-    "startingPrice": 49.97,
-    "buyNowPrice": 59.97,
-    "numBids": 0,
-    "shippingPrice": 0.01,
-    "oneCentShipping": true,
-    "sellerId": 122,
-    "endTime": "2026-12-08T19:30:00",
-    "startTime": "2026-12-01T20:19:03.947",
-    "remainingTime": "5h 12m",
-    "categoryId": 90,
-    "categoryName": "Earrings",
-    "imageURL": "https://shopgoodwillimages.azureedge.net/production/122\\Item\\2026-12-01\\f11f0c6a-9801-4a76-a673-15c870b4cd49ller_1201t1.jpeg",
-    "images": [
-      "https://shopgoodwillimages.azureedge.net/production/122\\Item\\2026-12-01\\f11f0c6a-9801-4a76-a673-15c870b4cd49ller_1201t1.jpeg"
-    ],
-    "sourceId": "search:searchText=1k",
-    "sourceType": "search",
-    "sourceLabel": "1k",
-    "scrapedAt": "2026-12-08T22:17:36.241Z"
-  },
-  {
     "itemId": "286458157",
     "listingUrl": "https://shopgoodwill.com/item/286458157",
     "title": "Huion Inspiroy Q11k Wireless Graphics Drawing Tablet Accessory Kit",
@@ -43,7 +15,7 @@
     "sellerId": 376,
     "endTime": "2026-12-09T19:00:00",
     "startTime": "2026-12-04T18:24:14",
-    "remainingTime": "1d 4h",
+    "remainingTime": "1h 36m",
     "categoryId": 183,
     "categoryName": "Personal Electronics",
     "imageURL": "https://shopgoodwillimages.azureedge.net/production/376\\Items\\2026-11-20\\d207f326-f953-481d-965f-51c7a65f48c9gewc_1120t1.jpeg",
@@ -53,7 +25,7 @@
     "sourceId": "search:searchText=1k",
     "sourceType": "search",
     "sourceLabel": "1k",
-    "scrapedAt": "2026-12-08T22:17:36.241Z"
+    "scrapedAt": "2026-12-10T01:23:58.088Z"
   },
   {
     "itemId": "286572393",
@@ -71,7 +43,7 @@
     "sellerId": 8,
     "endTime": "2026-12-10T18:36:00",
     "startTime": "2026-12-05T22:03:31.653",
-    "remainingTime": "2d 4h",
+    "remainingTime": "1d 1h",
     "categoryId": 178,
     "categoryName": "Peripherals",
     "imageURL": "https://shopgoodwillimages.azureedge.net/production/8\\Item\\2026-12-06\\b25f2c56-7ae1-4fe9-bde3-080c16a2fac7on42_1206t1.jpeg",
@@ -81,7 +53,35 @@
     "sourceId": "search:searchText=1k",
     "sourceType": "search",
     "sourceLabel": "1k",
-    "scrapedAt": "2026-12-08T22:17:36.242Z"
+    "scrapedAt": "2026-12-10T01:23:58.088Z"
+  },
+  {
+    "itemId": "286888567",
+    "listingUrl": "https://shopgoodwill.com/item/286888567",
+    "title": "Timberland Men's Tan Leather Boots A1KT7 Size 8.5 US Preowned",
+    "status": "ACTIVE",
+    "auctionState": "active",
+    "currentPrice": 10.99,
+    "minimumBid": 10.99,
+    "startingPrice": 10.99,
+    "buyNowPrice": 11.99,
+    "numBids": 0,
+    "shippingPrice": 0,
+    "oneCentShipping": false,
+    "sellerId": 181,
+    "endTime": "2026-12-10T18:39:00",
+    "startTime": "2026-12-08T19:45:28.693",
+    "remainingTime": "1d 1h",
+    "categoryId": 1914,
+    "categoryName": "Size 8.5",
+    "imageURL": "https://shopgoodwillimages.azureedge.net/production/181\\Item\\2026-12-08\\270f9ece-1699-4d6d-8820-644a17856b85nson_1208t1.jpeg",
+    "images": [
+      "https://shopgoodwillimages.azureedge.net/production/181\\Item\\2026-12-08\\270f9ece-1699-4d6d-8820-644a17856b85nson_1208t1.jpeg"
+    ],
+    "sourceId": "search:searchText=1k",
+    "sourceType": "search",
+    "sourceLabel": "1k",
+    "scrapedAt": "2026-12-10T01:23:58.088Z"
   },
   {
     "itemId": "286383828",
@@ -99,7 +99,7 @@
     "sellerId": 114,
     "endTime": "2026-12-10T20:24:00",
     "startTime": "2026-12-03T21:34:11.063",
-    "remainingTime": "2d 6h",
+    "remainingTime": "1d 3h",
     "categoryId": 397,
     "categoryName": "Modern",
     "imageURL": "https://shopgoodwillimages.azureedge.net/production/114\\Item\\2026-12-03\\77e15820-1044-484b-ab27-48293c1a6045igan_1203t1.jpeg",
@@ -109,7 +109,7 @@
     "sourceId": "search:searchText=1k",
     "sourceType": "search",
     "sourceLabel": "1k",
-    "scrapedAt": "2026-12-08T22:17:36.242Z"
+    "scrapedAt": "2026-12-10T01:23:58.088Z"
   },
   {
     "itemId": "286765277",
@@ -127,16 +127,16 @@
     "sellerId": 8,
     "endTime": "2026-12-12T18:07:00",
     "startTime": "2026-12-07T22:28:21.82",
-    "remainingTime": "4d 3h",
+    "remainingTime": "3d",
     "categoryId": 1997,
     "categoryName": "Size XL",
-    "imageURL": "https://shopgoodwillimages.azureedge.net/production/",
+    "imageURL": "https://shopgoodwillimages.azureedge.net/production/8\\Item\\2026-12-08\\7503c265-be5b-4cd5-bd0c-f12a3a994fbdevel_1208t1.jpeg",
     "images": [
-      "https://shopgoodwillimages.azureedge.net/production/"
+      "https://shopgoodwillimages.azureedge.net/production/8\\Item\\2026-12-08\\7503c265-be5b-4cd5-bd0c-f12a3a994fbdevel_1208t1.jpeg"
     ],
     "sourceId": "search:searchText=1k",
     "sourceType": "search",
     "sourceLabel": "1k",
-    "scrapedAt": "2026-12-08T22:17:36.242Z"
+    "scrapedAt": "2026-12-10T01:23:58.088Z"
   }
 ]
